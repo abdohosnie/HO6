@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HO6.csproj" />
+  <Project Path="HttpServer/HttpServer.csproj" />
+</Solution>
